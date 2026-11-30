@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fit_primary">#0F2922</color>
+    <color name="fit_accent">#10B981</color>
+    <color name="fit_accent_dark">#059669</color>
+    <color name="fit_bg">#F3F6F5</color>
+    <color name="fit_card">#FFFFFF</color>
+    <color name="fit_text_dark">#111827</color>
+    <color name="fit_text_muted">#6B7280</color>
+    <color name="fit_badge_bg">#D1FAE5</color>
+    <color name="fit_danger">#DC2626</color>
+</resources>

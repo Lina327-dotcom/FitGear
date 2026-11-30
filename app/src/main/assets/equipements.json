@@ -1,0 +1,10 @@
+{
+  "equipements": [
+    { "nom": "Tapis de Yoga", "categorie": "Yoga & Mobilité", "prix": 45.0, "imageKey": "yoga" },
+    { "nom": "Haltères 5kg", "categorie": "Musculation", "prix": 60.0, "imageKey": "halteres" },
+    { "nom": "Bouteille Isotherme", "categorie": "Hydratation", "prix": 25.0, "imageKey": "bouteille" },
+    { "nom": "Corde à Sauter", "categorie": "Cardio Training", "prix": 18.0, "imageKey": "corde" },
+    { "nom": "Gants de Fitness", "categorie": "Protection", "prix": 32.0, "imageKey": "gants" },
+    { "nom": "Bande Élastique", "categorie": "Renforcement", "prix": 15.0, "imageKey": "bande" }
+  ]
+}
